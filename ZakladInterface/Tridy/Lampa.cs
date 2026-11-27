@@ -4,12 +4,11 @@ using System.Text;
 
 namespace ZakladInterface.Tridy
 {
-    public class Lampa
+    public class Lampa : IZarizeni
     {
         public bool JeZapnuto { get; set; }
-
         public void Zapni()
-        {
+        { 
             JeZapnuto = true;
         }
 
