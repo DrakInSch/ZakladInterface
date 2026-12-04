@@ -17,10 +17,18 @@ namespace ZakladInterface
     /// </summary>
     public partial class MainWindow : Window
     {
-        // Vytvoření dvou samostatných zařízení
+
         Lampa lampa = new Lampa();
         Ventilator ventilator = new Ventilator();
         Projektor projektor = new Projektor();
+        List<IZarizeni> zarizeni = new List<IZarizeni>()
+        {
+            new Lampa(),
+            new Ventilator(),
+            new Projektor()
+        };
+
+
 
         public MainWindow()
         {
@@ -33,18 +41,8 @@ namespace ZakladInterface
         private void BtnZapnout_Click(
             object sender, RoutedEventArgs e)
         {
-            if (cmbZarizeni.SelectedIndex == 0)
-            {
-                lampa.Zapni();
-            }
-            else if (cmbZarizeni.SelectedIndex == 1)
-            {
-                ventilator.Zapni();
-            }
-            else if (cmbZarizeni.SelectedIndex == 2)
-            {
-                projektor.Zapni();
-            }
+            int vybraneZarizeni = cmbZarizeni.SelectedIndex;
+            zarizeni[vybraneZarizeni].Zapni();
 
             AktualizujStav();
         }
@@ -53,18 +51,8 @@ namespace ZakladInterface
         private void BtnVypnout_Click(
             object sender, RoutedEventArgs e)
         {
-            if (cmbZarizeni.SelectedIndex == 0)
-            {
-                lampa.Vypni();
-            }
-            else if (cmbZarizeni.SelectedIndex == 1)
-            {
-                ventilator.Vypni();
-            }
-            else if (cmbZarizeni.SelectedIndex == 2)
-            {
-                projektor.Vypni();
-            }
+            int vybraneZarizeni = cmbZarizeni.SelectedIndex;
+            zarizeni[vybraneZarizeni].Vypni();
 
             AktualizujStav();
         }
