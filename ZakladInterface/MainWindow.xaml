@@ -62,8 +62,19 @@
             <Button Content="Vypnout"
                     Width="110"
                     Height="35"
+                    Margin="0,0,10,0"
                     Click="BtnVypnout_Click"/>
-
+            
+            <Button Content="Zapnout Všechny"
+                    Width="110"
+                    Height="35"
+                    Margin="0,0,10,0"
+                    Click="BtnZapnoutVsechny_Click"/>
+            
+            <Button Content="Vypnout Všechny"
+                    Width="110"
+                    Height="35"
+                    Click="BtnVypnoutVsechny_Click"/>
         </StackPanel>
 
         <!-- Výpis stavu -->

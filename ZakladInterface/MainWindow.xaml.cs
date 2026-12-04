@@ -117,5 +117,25 @@ namespace ZakladInterface
                 $"Ventilátor: {stavVentilatoru}\n" +
                 $"Projektor: {stavProjektoru}";
         }
+
+        private void BtnZapnoutVsechny_Click(object sender, RoutedEventArgs e)
+        {
+            foreach(var zarizeniItem in zarizeni)
+            {
+                zarizeniItem.Zapni();
+            }
+
+            AktualizujStav();
+        }
+
+        private void BtnVypnoutVsechny_Click(object sender, RoutedEventArgs e)
+        {
+            foreach(var zarizeniItem in zarizeni)
+            {
+                zarizeniItem.Vypni();
+            }
+
+            AktualizujStav();
+        }
     }
 }
