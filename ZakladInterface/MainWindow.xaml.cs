@@ -21,18 +21,18 @@ namespace ZakladInterface
         Lampa lampa = new Lampa();
         Ventilator ventilator = new Ventilator();
         Projektor projektor = new Projektor();
-        List<IZarizeni> zarizeni = new List<IZarizeni>()
-        {
-            new Lampa(),
-            new Ventilator(),
-            new Projektor()
-        };
-
-
+        List<IZarizeni> zarizeni;
 
         public MainWindow()
         {
             InitializeComponent();
+
+            zarizeni = new List<IZarizeni>
+            {
+                lampa,
+                ventilator,
+                projektor
+            };
 
             AktualizujStav();
         }
