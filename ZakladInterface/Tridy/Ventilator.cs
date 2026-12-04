@@ -4,18 +4,11 @@ using System.Text;
 
 namespace ZakladInterface.Tridy
 {
-    public class Ventilator : IZarizeni
+    public class Ventilator : Zarizeni
     {
-        public bool JeZapnuto { get; set; }
-
-        public void Zapni()
+        public override string Popis()
         {
-            JeZapnuto = true;
-        }
-
-        public void Vypni()
-        {
-            JeZapnuto = false;
+            return "Toto je ventilátor.";
         }
     }
 }

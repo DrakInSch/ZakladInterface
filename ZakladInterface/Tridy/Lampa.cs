@@ -4,17 +4,11 @@ using System.Text;
 
 namespace ZakladInterface.Tridy
 {
-    public class Lampa : IZarizeni
+    public class Lampa : Zarizeni
     {
-        public bool JeZapnuto { get; set; }
-        public void Zapni()
-        { 
-            JeZapnuto = true;
-        }
-
-        public void Vypni()
+        public override string Popis()
         {
-            JeZapnuto = false;
+            return "Toto je lampa.";
         }
     }
 }

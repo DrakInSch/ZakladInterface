@@ -4,16 +4,11 @@ using System.Text;
 
 namespace ZakladInterface.Tridy
 {
-    internal class Projektor : IZarizeni
+    internal class Projektor : Zarizeni
     {
-        public bool JeZapnuto { get; set; }
-        public void Zapni()
+        public override string Popis()
         {
-            JeZapnuto = true;
-        }
-        public void Vypni()
-        {
-            JeZapnuto = false;
+            return "Toto je projektor.";
         }
     }
 }
